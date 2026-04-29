@@ -1,4 +1,3 @@
 
  hello Amity University Bengaluru
- B.tech CSE(AI&ML)
-
+ B.tech(AI&ML)
